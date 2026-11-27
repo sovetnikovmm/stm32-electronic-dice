@@ -4,6 +4,13 @@ An electronic dice device built around the **STM32F103C8T6** microcontroller. Fo
 
 The repository contains the Altium Designer project, PCB views, fabrication files, BOM, and the original Russian engineering documentation.
 
+## My Contribution
+
+I developed this project independently from the initial circuit design to the
+assembled device. I selected the components, designed the schematic and PCB,
+prepared the engineering documentation, and personally assembled and soldered
+the board.
+
 ## Block Diagram
 
 [![Block diagram](hardware/images/block-diagram.jpg)](hardware/images/block-diagram.jpg)

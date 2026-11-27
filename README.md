@@ -43,7 +43,8 @@ The PCB is a **two-layer board**, **85 × 60 mm**. Components are mounted on one
 
 [![Assembled PCB](hardware/images/pcb-real.png)](hardware/images/pcb-real.png)
 
-The assembled board is shown above. The intended operating sequence is to display a random dice combination every five seconds. The return button recalls the previous combination; after five seconds, automatic updates resume.
+The assembled board is shown above. On the assembled board, the LEDs display random dice combinations every five
+seconds. The return button recalls the previous combination.
 
 ## Bill of Materials
 
